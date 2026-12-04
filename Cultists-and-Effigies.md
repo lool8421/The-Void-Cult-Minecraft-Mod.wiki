@@ -14,7 +14,7 @@ You can change cultist type by giving them a sin fruit of a different type, for 
 
 Effigies are essentially an upgrade to cultists. They won't take breaks and won't distrust you, Those take up space of 2 cultists but run rituals 3x as fast and have significantly lower influence on the server performance. 
 
-However effigies still must be attuned with an appropriate Sin Fruit. You can tell what their ritual type is by their particles or by right clicking on them with an empty hand.
+However effigies still must be attuned with an appropriate Sin Fruit. You can tell what their ritual type is by their particles or by right clicking on them with an empty hand. Their default crafting recipe requires a totem of undying which can be achieved around tier 3-4 ritual stage.
 
 <img width="994" height="528" alt="image" src="https://github.com/user-attachments/assets/ab4e14fa-3d34-4c7a-a3ed-3a1ce07f4740" />
 
