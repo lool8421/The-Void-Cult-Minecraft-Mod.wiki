@@ -8,7 +8,7 @@ Cultists perform rituals related to their type, for example a greed cultist will
 
 You can change cultist type by giving them a sin fruit of a different type, for example if you want to convert a wrath cultist to a greed cultist, just give it a fruit of greed.
 
-<img width="863" height="889" alt="image" src="https://github.com/user-attachments/assets/e0e1021d-7c7f-4a86-997a-300cec5fa10c" />
+<img width="863" height="789" alt="image" src="https://github.com/user-attachments/assets/e0e1021d-7c7f-4a86-997a-300cec5fa10c" />
 
 ## Ender Effigies
 
