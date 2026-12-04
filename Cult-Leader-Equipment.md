@@ -15,5 +15,6 @@ This staff can be primarily used to manage your enderman cultists so you can man
 - Click on a Void Altar to try to assign all followers to it. 
 
 Note: Cultists won't listen to your orders if you're not trusted.
-
-<img width="462" height="499" alt="image" src="https://github.com/user-attachments/assets/17a89746-780d-4b0a-9f01-a24de9447c12" />
+<p align="center">
+<img width="462" height="459"  alt="image" src="https://github.com/user-attachments/assets/17a89746-780d-4b0a-9f01-a24de9447c12" />
+</p>
