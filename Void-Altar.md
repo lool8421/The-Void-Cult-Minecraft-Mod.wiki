@@ -42,3 +42,5 @@ A void altar will run checks every few seconds. First it will check if the altar
 TL;DR: It will automatically recruit nearby workers, prioritizing effigies.
 
 Ender effigies unlike cultists take up 2 worker slots in an altar, however those by default work 3x faster.
+
+Cultists can be manually assigned to altars via Cult Leader Staff while wearing Ender Cultist Helmet if you want to force their assignment manually.
