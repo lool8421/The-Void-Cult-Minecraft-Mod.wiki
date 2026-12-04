@@ -29,7 +29,9 @@ Altars let you perform one of the 6 ritual types. Each ritual type has its own l
 - Gluttony - Generates foods and items related to enchanting.
 - Sloth - Generates loot from random structures.
 
-Additionally rituals can produce extra portal matter when successful. Rituals will automatically fail if there's more than 50 items stuck on top of the altar as a feature to protect from lag (adjustable via config).
+Additionally rituals can produce extra portal matter when successful. Rituals will automatically fail if there's more than 50 items stuck on top of the altar as a feature to protect from lag (adjustable via config). 
+
+All items produced by rituals spawn directly 3 blocks above the altar, you can use that fact to place flowing water or a hopper there to automate the item collection. High tier altars might additionally require you to sort everything you produce due to a large variety of loot you could potentially get from rituals.
 
 Right click on an altar to learn about its statistics such as assigned worker count, tier or worker capacity. Right click on it with a portal matter to perform a ritual of a random type. Dedicated workers will perform rituals for you of a specified type for free, however at a slower pace than spending portal matter.
 
@@ -39,3 +41,4 @@ A void altar will run checks every few seconds. First it will check if the altar
 
 TL;DR: It will automatically recruit nearby workers, prioritizing effigies.
 
+Ender effigies unlike cultists take up 2 worker slots in an altar, however those by default work 3x faster.
