@@ -30,7 +30,7 @@ The mod involves 2 primary methods of configuration. If something does not align
 
 ## Datapacks
 
-Recipes can be overwritten at datapack/data/thevoidcult/recipe/
+Recipes can be overwritten at `datapack/data/thevoidcult/recipe/`, to remove a recipe just overwrite json file contents with `{}`, alternatively use [recipe generator](https://misode.github.io/recipe/) or any other tool such as KubeJS to create your own recipes.
 
 Ritual loot tables can be changed/overwritten at datapack/data/thevoidcult/loot_table/thevoidcult_rituals/ritual_<sintype>_<tier> (for example: ritual_wrath_1.json). Possible sin types: wrath, greed, gluttony, envy, pride, sloth. Recommended to use the [loot table generator](https://misode.github.io/loot-table/) for this task
 
