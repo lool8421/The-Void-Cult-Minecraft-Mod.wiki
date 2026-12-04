@@ -5,4 +5,4 @@ Warped ore blocks are glowing variants of ore blocks which can be used for upgra
 - Warped Diamond Block = Diamond Block + 6 Portal Matter
 - Warped Netherite Block = Netherite Block + 8 Portal Matter
 
-Additionally you can craft crying obsidian out of regular obsidian + 2 portal matter.
+Additionally you can craft crying obsidian: Obsidian + 2 Portal Matter.
