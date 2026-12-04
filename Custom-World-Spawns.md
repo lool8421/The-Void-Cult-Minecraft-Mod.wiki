@@ -8,4 +8,4 @@ The mod comes shipped with 3 datapacks, each datapack gives a different unique e
 
 To play a given mode, just attach a datapack to the world upon its creation. In case you try to load multiple datapacks, only the one at the top of the list will be used and the rest will be put into sleep mode (although it is strongly recommended to use only 1 datapack at a time to avoid any potential bugs). If you're a modpack creator, you can use common configs to configure which if any datapack will be loaded by default upon world creation.
 
-for each end spawn variant, it is possible to beat the mod by obtaining the end portal from scratch. it is however recommended to play the mod with other inventory management/logistics/storage mods since you will have to sift through a massive amount of items (literally speaking of thousands or even millions)
+For each end spawn variant, it is possible to beat the mod by obtaining the end portal from scratch. it is however recommended to play the mod with other inventory management/logistics/storage mods since you will have to sift through a massive amount of items (literally speaking of thousands or even millions)
