@@ -6,3 +6,5 @@ Warped ore blocks are glowing variants of ore blocks which can be used for upgra
 - Warped Netherite Block = Netherite Block + 8 Portal Matter
 
 Additionally you can craft crying obsidian: Obsidian + 2 Portal Matter.
+
+Higher tier blocks have a stronger glow and all have very high blast resistance.
