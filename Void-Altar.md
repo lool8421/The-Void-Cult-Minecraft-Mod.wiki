@@ -13,9 +13,18 @@ Example of a max level altar:
 
 <img width="1242" height="600" alt="image" src="https://github.com/user-attachments/assets/1964f297-fb6d-4d3f-8b52-a1ca0e905e0e" />
 
+If you place an altar too close to an another altar, they will interfere with each other, setting the level of both altars to 0 regardless of their initial tier. Keep altars at a distance of minimum 11 blocks to make sure that the interference won't occur. This feature exists to make it impossible to make altars share base blocks.
 
-If you place an altar too close to an another altar, they will interfere with each other, setting the level of both altars to 0. Keep altars at a distance of minimum 11 blocks to make sure that the interference won't occur. This feature exists to make it impossible to make altars share base blocks.
+Altars let you perform one of the 6 ritual types. Each ritual type has its own loot table which by default look as follows:
+- Wrath - Generates mob pearls, which are essentially spawn eggs except you can't spawn baby mobs nor modify spawners with these.
+- Greed - Generates mining loot, strongly recommended for progressing through this mod since you'll need a lot of ores for better altars.
+- Pride - Generates woods and plants
+- Envy - Generates building blocks, dyes and other decorative materials. Tier 5 additionally has a tiny chance of producing end portal frames.
+- Gluttony - Generates foods and items related to enchanting.
+- Sloth - Generates loot from random structures.
 
-Right click on an altar to learn about its statistics.
+Additionally rituals can produce extra portal matter when successful. Rituals will automatically fail if there's more than 50 items stuck on top of the altar as a feature to protect from lag (adjustable via config).
+
+Right click on an altar to learn about its statistics such as assigned worker count, tier or worker capacity. Right click on it with a portal matter to perform a ritual of a random type. Dedicated workers will perform rituals for you of a specified type for free, however at a slower pace than spending portal matter.
 
 
