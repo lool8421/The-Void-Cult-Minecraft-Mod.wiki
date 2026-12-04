@@ -38,7 +38,8 @@ Ritual loot tables can be changed/overwritten at datapack/data/thevoidcult/loot_
 
 If you want to make a mob unaffected by volatile portal matter's violent teleportation, include it in the entity tag: datapack/data/thevoidcult/tags/entity_type/teleport_resistant.json with the following contents:
 
-```{
+```
+{
   "replace": false,
   "values": [
     "your",
@@ -47,4 +48,5 @@ If you want to make a mob unaffected by volatile portal matter's violent telepor
     "goes",
     "here"
   ]
-}```
+}
+```
