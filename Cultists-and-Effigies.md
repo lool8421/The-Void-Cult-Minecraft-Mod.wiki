@@ -8,7 +8,7 @@ Cultists perform rituals related to their type, for example a greed cultist will
 
 You can change cultist type by giving them a sin fruit of a different type, for example if you want to convert a wrath cultist to a greed cultist, just give it a fruit of greed.
 
-<img width="664" height="447" alt="image" src="https://github.com/user-attachments/assets/24dd145d-cecf-4f34-8d25-37424972274f" />
+<img width="863" height="889" alt="image" src="https://github.com/user-attachments/assets/e0e1021d-7c7f-4a86-997a-300cec5fa10c" />
 
 ## Ender Effigies
 
@@ -16,5 +16,5 @@ Effigies are essentially an upgrade to cultists. They won't take breaks and won'
 
 However effigies still must be attuned with an appropriate Sin Fruit. You can tell what their ritual type is by their particles or by right clicking on them with an empty hand.
 
-<img width="994" height="558" alt="image" src="https://github.com/user-attachments/assets/ab4e14fa-3d34-4c7a-a3ed-3a1ce07f4740" />
+<img width="994" height="528" alt="image" src="https://github.com/user-attachments/assets/ab4e14fa-3d34-4c7a-a3ed-3a1ce07f4740" />
 
